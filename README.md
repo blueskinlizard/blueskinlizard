@@ -12,12 +12,11 @@ If you're a professor/student viewing my code, feel free to contact me regarding
 
 I'm fascinated by questions at the intersection of **machine learning**, **human behavior**, and **real-world systems**.  
 My current research interests include:
-- **Evolutionary AI** 
-- **Geospatial ML** 
-- **Data visualization & HCI** 
-- **AI + robotics** 
-- **Interpretable & responsible AI**
-- **AI in Space** 
+- **Multimodal architecture** 
+- **Evolutionary ML/PSO**
+-  **Cybersecurity + ML**
+- **Computational genomics** 
+- **Data visualization sciences** 
 ---
 
 ###  Currently Learning  
