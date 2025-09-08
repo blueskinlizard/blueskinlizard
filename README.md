@@ -12,7 +12,6 @@ If you're a professor/student viewing my code, feel free to contact me regarding
 
 I'm fascinated by questions at the intersection of **machine learning**, **human behavior**, and **real-world systems**.  
 My current research interests include:
-- **Multimodal architecture** 
 - **Evolutionary ML/PSO**
 -  **Cybersecurity + ML**
 - **Computational genomics** 
