@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Adrian Tkachenko (@blueskinlizard)
 
 ### Who Am I?  
-I’m a high school developer (hopefully soon-to-be researcher), focused on building practical ML systems with strong foundations in general ML, web deployment, and real-world application.
+I’m a programmer focused on building practical ML systems with strong foundations in general ML, web deployment, and real-world application.
 I am actively seeking opportunities to deepen my research experience under mentorship.
 
 If you're a professor/student viewing my code, feel free to contact me regarding any questions about my projects, I'd love to answer and explain!
@@ -9,18 +9,11 @@ If you're a professor/student viewing my code, feel free to contact me regarding
 ---
 
 ### Research Interests
-
-I'm fascinated by questions at the intersection of **machine learning**, **human behavior**, and **real-world systems**.  
-My current research interests include:
-- **Evolutionary ML/PSO**
+- **Evolutionary ML/Particle Swarm Optimization**
 -  **Cybersecurity + ML**
 - **Computational genomics** 
 - **Data visualization sciences** 
 ---
-
-###  Currently Learning  
--  TensorFlow (incl. TensorFlow.js), GraphQL, MongoDB, TypeScript, Low-Level Programming, WPILib and self-hosted Raspberry Pi setups for ML demos
-
 
 ###  Technologies I Know  
 <table> 
@@ -83,39 +76,6 @@ My current research interests include:
 </table>
 
 ---
-
-###  Notable Projects  
-
-#### 🎭 EvoDilemma  
-A large-scale **evolutionary AI simulation** that explores the emergence of cooperation, deception, and memory-based strategy in the Iterated Prisoner’s Dilemma.  
-- Simulates 600+ neural agents evolving in Watts-Strogatz small-world networks  
-- Implements crossover with random weight masking and stratified mutation  
-- Fitness-based pruning and full match history tracking  
-- Real-time Unity visualization with interaction networks  
-- Distributed system with Flask + PyTorch backend communicating with Unity client  
-
-🔗 [EvoDilemma Repo](https://github.com/blueskinlizard/EvoDilemma)  
-*Built with Unity (C#), Flask, PyTorch,*
-
----
-#### 🗺️ NutriMap  
-A geographic ML web app that **maps and forecasts food insecurity** across the nation.  
-- Autoencoder + K-Means pipeline clusters census tracts by current food access risk  
-- XGBoost forecasts future food desert emergence using multi-year historical data  
-- React + Leaflet dashboard visualizes risk zones and predictive trends  
-
-🔗 [NutriMap Repo](https://github.com/blueskinlizard/NutriMap)  
-*Built with PyTorch, scikit-learn, React.js, Leaflet.js*
-
----
-#### ⭐ StarTrack  
-An interactive **stellar classification dashboard** combining tabular metadata and spectral flux data with multimodal deep learning.  
-- Dual-branch model: Dense net for metadata, BiLSTM for spectral sequences  
-- Lookup stars by PLATE-MJD-FIBERID and compare model predictions vs actual labels  
-- Built as a learning project with React.js frontend and PyTorch backend  
-
-🔗 [StarTrack Repo](https://github.com/blueskinlizard/startrack)  
-*Built with PyTorch, scikit-learn, TailwindCSS React.js, Node.js*
 
 ---
 ### Contact  
