@@ -1,7 +1,4 @@
 # 👋 Hi, I'm Adrian Tkachenko (@blueskinlizard)
-
-### Who Am I?  
-I’m a programmer focused on building practical ML systems with strong foundations in general ML, web deployment, and real-world application.
 I am actively seeking opportunities to deepen my research experience under mentorship.
 
 If you're a professor/student viewing my code, feel free to contact me regarding any questions about my projects, I'd love to answer and explain!
@@ -10,7 +7,7 @@ If you're a professor/student viewing my code, feel free to contact me regarding
 
 ### Research Interests
 - **Evolutionary ML/Particle Swarm Optimization**
--  **Cybersecurity + ML**
+-  **Federated Learning**
 - **Computational genomics** 
 - **Data visualization sciences** 
 ---
@@ -95,6 +92,4 @@ If you're a professor/student viewing my code, feel free to contact me regarding
 ### Fun Facts  
 - **1400 Elo** on Chess.com ♟️ 
 - I can **solve a Rubik’s Cube in under 20 seconds** 
-- My favorite programming language is **C#**  
-- I love western novels! 
-- I'm building **adaptive gameplay systems** for Unity games using Python (stay tuned)
+
