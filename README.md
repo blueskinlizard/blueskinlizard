@@ -90,5 +90,5 @@ If you're a professor/student viewing my code, feel free to contact me regarding
 ### Fun Facts  
 - **1400 Elo** on Chess.com ♟️ 
 - I can **solve a Rubik’s Cube in under 20 seconds**
-- Hopefully a research intern in the future?
+- Hopes to be a research intern in the future
 
