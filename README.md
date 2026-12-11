@@ -148,5 +148,5 @@ I build algorithms and machine-learning methods for computational genomics. My w
 <p align="center">
   <img width="1500" height="375" alt="footer" src="https://github.com/user-attachments/assets/d0e13042-47b4-4033-a33d-f66e27bfa7b3" />
   <br />
-  <sub><i>Always building, always learning.</i></sub>
+  <sub><i>I told you I'm never going back.</i></sub>
 </p>
