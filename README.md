@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1500" height="500" alt="banner-liminal" src="https://github.com/user-attachments/assets/177601bd-2455-4230-9171-0abb30bf5e10" />
+  <img width="1500" height="500" alt="banner-liminal" src="https://github.com/user-attachments/assets/1be5cb95-6ebd-49d2-9801-f0f366a3a39f" />
 </p>
 
 <h1 align="center">Adrian Tkachenko</h1>
@@ -22,37 +22,105 @@
 
 I build algorithms and machine-learning methods for computational genomics. My work spans **alignment-free sequence analysis**, **genomic data compression**, **GPU acceleration**, and **interactive data visualization**, all aimed at making genomic analysis faster and more efficient through better algorithms and hardware-aware design.
 
-> [!TIP]
-> If you're a researcher, professor, or student interested in one of my projects, reach out. I'm always happy to walk through an implementation or trade ideas.
-
 ## Research
 
-| Area | Focus |
-|:--|:--|
-| **Computational Genomics** | alignment-free analysis · genomic compression · sequence comparison |
-| **Machine Learning for Biology** | ML-based estimation · genomic data processing · algorithmic optimization |
-| **High-Performance Computing** | GPU acceleration · parallel algorithms · hardware-aware optimization |
-| **Computer Architecture** | FPGA acceleration · memory systems · architectures for genomic workloads |
-| **Data Visualization** | large-scale genomic data · interactive graph analytics |
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img width="84" alt="orb-genomics" src="https://github.com/user-attachments/assets/8d9714f5-6565-4315-a73c-91490279f0de" />
+      <h4>Computational Genomics</h4>
+      <sub>alignment-free analysis<br />genomic compression<br />sequence comparison</sub>
+      <br /><br />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img width="84" alt="orb-ml" src="https://github.com/user-attachments/assets/b9404d6d-2bff-419a-985e-4e7328349cbe" />
+      <h4>Machine Learning for Biology</h4>
+      <sub>ML-based estimation<br />genomic data processing<br />algorithmic optimization</sub>
+      <br /><br />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img width="84" alt="orb-hpc" src="https://github.com/user-attachments/assets/f11cf397-45bb-43cc-aea2-fb8a578d9f50" />
+      <h4>High-Performance Computing</h4>
+      <sub>GPU acceleration<br />parallel algorithms<br />hardware-aware optimization</sub>
+      <br /><br />
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img width="84" alt="orb-arch" src="https://github.com/user-attachments/assets/dafd38f9-0985-42d2-86db-7cb0bfd56be1" />
+      <h4>Computer Architecture</h4>
+      <sub>FPGA acceleration<br />memory systems<br />architectures for genomic workloads</sub>
+      <br /><br />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img width="84" alt="orb-viz" src="https://github.com/user-attachments/assets/d64d40a7-4da9-4473-8543-0ab3dcbaa053" />
+      <h4>Data Visualization</h4>
+      <sub>large-scale genomic data<br />interactive graph analytics</sub>
+      <br /><br />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img width="84" alt="orb-collab" src="https://github.com/user-attachments/assets/0691a8fd-4c6c-46ed-bf55-f19589c0fb2c" />
+      <h4>Open to Collaboration</h4>
+      <sub>researchers, professors &amp; students:<br /><a href="mailto:blueskinlizard@gmail.com">reach out</a> to talk implementations<br />or trade ideas</sub>
+      <br /><br />
+    </td>
+  </tr>
+</table>
 
 ## Projects
 
-| Project | Description |
-|:--|:--|
-| **FASTR** | Lossless FASTQ compression through implicit partitioned range encoding, combining nucleotides and quality scores into a single representation. |
-| **SmartSnake** | Machine-learning edit distance estimation from alignment-free sequence statistics, for pre-alignment filtering and sequence comparison pipelines. |
-| **PrioriNet** | Priority-driven genomic data visualization using graph analytics, dimensionality reduction, and interactive exploration. |
-| **GenZ** | Mentoring and coordinating high-school researchers on collaborative bioinformatics research. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img width="720" height="300" alt="project-fastr" src="https://github.com/user-attachments/assets/0da2fdf1-460b-4ea8-a87c-f71761fb6721" />
+      <h3>FASTR</h3>
+      Lossless FASTQ compression through implicit partitioned range encoding, combining nucleotides and quality scores into a single representation.
+      <br /><br />
+      <code>compression</code> <code>range coding</code> <code>FASTQ</code>
+    </td>
+    <td width="50%" valign="top">
+      <img width="720" height="300" alt="project-smartsnake" src="https://github.com/user-attachments/assets/9e4f441e-2a12-4765-925b-219b9dfa2af7" />
+      <h3>SmartSnake</h3>
+      Machine-learning edit distance estimation from alignment-free sequence statistics, for pre-alignment filtering and sequence comparison pipelines.
+      <br /><br />
+      <code>machine learning</code> <code>edit distance</code> <code>pre-alignment</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img width="720" height="300" alt="project-priorinet" src="https://github.com/user-attachments/assets/43a1d2f8-8e51-4bea-83db-147684b74916" />
+      <h3>PrioriNet</h3>
+      Priority-driven genomic data visualization using graph analytics, dimensionality reduction, and interactive exploration.
+      <br /><br />
+      <code>graph analytics</code> <code>cuGraph</code> <code>visualization</code>
+    </td>
+    <td width="50%" valign="top">
+      <img width="720" height="300" alt="project-genz" src="https://github.com/user-attachments/assets/c656a178-a685-48c0-9b70-adc959f20e8b" />
+      <h3>GenZ</h3>
+      Mentoring and coordinating high-school researchers on collaborative bioinformatics research.
+      <br /><br />
+      <code>mentorship</code> <code>outreach</code> <code>bioinformatics</code>
+    </td>
+  </tr>
+</table>
+
+<!-- To link a project, wrap its title: <h3><a href="https://github.com/blueskinlizard/REPO">FASTR</a></h3> -->
 
 ## Toolkit
 
-<table>
-  <tr><td><b>Languages</b></td><td><code>Python</code> <code>C++</code> <code>JavaScript</code> <code>Java</code> <code>C#</code></td></tr>
-  <tr><td><b>ML &amp; Scientific</b></td><td><code>PyTorch</code> <code>scikit-learn</code> <code>NumPy</code> <code>Pandas</code></td></tr>
-  <tr><td><b>GPU &amp; HPC</b></td><td><code>CUDA</code> <code>cuGraph</code></td></tr>
-  <tr><td><b>Web &amp; Visualization</b></td><td><code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Redis</code> <code>WebSockets</code> <code>Arrow IPC</code></td></tr>
-  <tr><td><b>Workflow</b></td><td><code>Git</code> <code>Linux</code> <code>Neovim</code></td></tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,js,java,cs,pytorch,sklearn,react,nodejs,postgres,redis,git,linux,neovim&theme=dark&perline=7" alt="Python, C++, JavaScript, Java, C#, PyTorch, scikit-learn, React, Node.js, PostgreSQL, Redis, Git, Linux, Neovim" />
+</p>
+
+<p align="center">
+  <sub>also &nbsp;<code>CUDA</code> <code>cuGraph</code> <code>NumPy</code> <code>Pandas</code> <code>WebSockets</code> <code>Arrow IPC</code></sub>
+</p>
 
 ## GitHub Stats
 
@@ -69,10 +137,16 @@ I build algorithms and machine-learning methods for computational genomics. My w
 <details>
 <summary><b>Off the clock</b></summary>
 <ul>
-  <li>♟️ 1400 Elo on Chess.com</li>
+  <li>♟️ 1600 Elo on Chess.com</li>
   <li>🧩 Rubik's Cube in under 20 seconds</li>
   <li>🧑‍🏫 I genuinely enjoy teaching and explaining complicated ideas</li>
 </ul>
 </details>
 
-<p align="center"><sub><i>Always building, always learning.</i></sub></p>
+<br />
+
+<p align="center">
+  <img width="1500" height="375" alt="footer" src="https://github.com/user-attachments/assets/d0e13042-47b4-4033-a33d-f66e27bfa7b3" />
+  <br />
+  <sub><i>Always building, always learning.</i></sub>
+</p>
